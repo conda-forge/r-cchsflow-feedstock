@@ -3,7 +3,7 @@
 
 package:
   name: r-cchsflow
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4f48dc428f5b3e2336acecb7232d4ce9acdd581c15a534dfffd6a0cf590fceb2
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
